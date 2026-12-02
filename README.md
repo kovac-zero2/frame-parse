@@ -1,2 +1,5 @@
 # frame-parse
-Lightweight Solidity utilities and helpers (frame-parse)
+
+Lightweight `Solidity` utilities maintained by @kovac-zero2.
+
+- Focus: Data modeling, constraint design, and audit-friendly ledgers.
